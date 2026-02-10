@@ -1,0 +1,55 @@
+.basket-empty {
+    height: 700px;
+    width: 100%;
+    display: flex;
+    justify-content: center;
+    align-items: center;
+    font-family: 'Times New Roman', Times, serif;
+    font-size: 50px;
+    font-weight: 600;
+    color: gray;
+    flex-direction: column;
+}
+
+.basket-item {
+    display: flex;
+    flex-direction: row;
+    margin-top: 20px;
+    height: 250px;
+    border-bottom: 1px solid;
+}
+
+.basket-item-image>img {
+    max-width: 120px;
+    max-height: 200px;
+    margin-right: 20px;
+}
+
+.basket-item-image {
+    display: flex;
+    align-items: center;
+}
+
+
+.basket-item-info>p {
+    display: flex;
+    flex-direction: column;
+    padding: 0;
+    margin: 10px;
+    font-size: 15px;
+    font-weight: 600;
+}
+
+.basket-item-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+}
+
+.delete-icon {
+    margin-left: 5px;
+    font-size: 25px;
+    color: red;
+    cursor: pointer;
+
+}

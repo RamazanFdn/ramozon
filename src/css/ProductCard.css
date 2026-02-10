@@ -1,0 +1,42 @@
+.product-card {
+    display: flex;
+    flex-direction: column;
+    width: 250px;
+    height: 300px;
+    justify-content: center;
+    align-items: center;
+    box-shadow: 1px 3px 4px green;
+    margin-bottom: 35px;
+    border-radius: 50px;
+}
+
+.product-card:hover {
+    box-shadow: 2px 6px 8px rgb(128, 4, 0);
+    transition: all 0.2s;
+}
+
+.product-info {
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+    text-align: center;
+}
+
+.product-image {
+    width: 50px;
+    height: 50px;
+}
+
+.detail-button {
+    border-radius: 40px;
+    cursor: pointer;
+    background-color: rgb(255, 255, 255);
+    border: 1px solid grey;
+}
+
+.detail-button:hover {
+    background-color: rgb(136, 18, 150);
+    color: white;
+    transition: all 0.3s;
+}
